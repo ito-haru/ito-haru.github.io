@@ -1,0 +1,15 @@
+# 受賞歴（書いた順に表示する。新しいものを上に）
+# 必須: name, org, date（YYYY-MM）
+# 任意: *_en（英語版 CV 用の表記）
+
+- name: 田邊朔郎賞（卒業論文）
+  name_en: Tanabe Award (Undergraduate Thesis)
+  org: 東京大学 工学部 社会基盤学科
+  org_en: Department of Civil Engineering, The University of Tokyo
+  date: 2026-03
+
+- name: 工学部長賞（研究）（卒業論文）
+  name_en: Dean's Award for Research (Undergraduate Thesis)
+  org: 東京大学 工学部
+  org_en: Faculty of Engineering, The University of Tokyo
+  date: 2026-03

@@ -1,0 +1,8 @@
+# 教育活動（TA など。書いた順に表示する。新しいものを上に）
+# 必須: name, term（左の列に出す時期の表記。リストで書くと行を分ける）
+# 任意: details, *_en（英語版 CV 用の表記）
+
+- name: TA「応用プロジェクトV」（東京大学 工学部 社会基盤学科）
+  name_en: Teaching Assistant, Applied Project V (Department of Civil Engineering, The University of Tokyo)
+  term: 2026年度
+  term_en: "2026"                # 引用符なしだと数値として読まれる

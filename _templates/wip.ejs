@@ -1,0 +1,17 @@
+<%
+// Work in Progress のリスト（英語・日本語ページ共通）。データは data/wip.yml
+// Quarto のテンプレートは lodash 形式（イコール付きタグはそのまま出力，ハイフン付きタグはHTMLエスケープして出力）
+// site: false の項目はサイトに出さない（CV にだけ出る）
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// [A] → A，[A, B] → A and B，[A, B, C] → A, B and C
+const joinNames = (list) => list.length <= 1 ? list.join("") : list.slice(0, -1).join(", ") + " and " + list[list.length - 1];
+%>
+<ol class="wip-list">
+<% for (const item of items) {
+  if (item.site === false) continue;
+%>
+  <li <%= metadataAttrs(item) %>>
+    <%- item.title %><% if (item.coauthors && item.coauthors.length) { %> (with <%- joinNames(item.coauthors) %>)<% } %><% if (item.links) { for (const l of item.links) { %> <a class="wip-link" href="<%= esc(l.url) %>">[<%- l.label %>]</a><% } } %>
+  </li>
+<% } %>
+</ol>

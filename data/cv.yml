@@ -1,0 +1,13 @@
+# CV の基本情報（cv/cv.typ が読む）
+# *_en は英語版 CV 用の表記（なければ元の表記を使う）
+
+name: 伊藤 晴人
+name_en: Haruto Ito
+name_sub: Haruto ITO          # 日本語版で氏名の横に併記
+web: https://harutoito.com
+
+interests: [交通経済学, 空間経済学, 計量経済学, 計算経済学, 便益分析, 高速鉄道, 交通再編, 人口動態]
+interests_en: [Transport Economics, Spatial Economics, Econometrics, Computational Economics, Welfare Analysis, High-Speed Rail, Transport Network Restructuring, Population Dynamics]
+
+memberships: [土木学会, 応用地域学会]
+memberships_en: [Japan Society of Civil Engineers (JSCE), Applied Regional Science Conference (ARSC)]

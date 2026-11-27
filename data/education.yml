@@ -1,0 +1,56 @@
+# 学歴（CV に書いた順に表示する。新しいものを上に）
+# 必須: name, start（YYYY-MM）
+# 任意: end（YYYY-MM または present。なければ「YYYY年M月 –」と開いたまま表示）
+#       details（2行目以降に字下げして出す補足）
+#       *_en（英語版 CV 用の表記）
+#       cv: false（CV には出さない。データとしては残す）
+# start が CV を生成した月より先なら，end: present は出さず「YYYY年M月 –」とだけ表示する
+
+- name: 東京大学 工学系4WINGS 科学技術協創コース
+  name_en: Science and Technology Co-Creation Course, School of Engineering 4WINGS, The University of Tokyo
+  start: 2026-12
+  end: present
+  cv: false                     # CV ではフェローシップの節にだけ載せる
+
+- name: 東京大学 高齢社会総合研究国際卓越大学院（WINGS-GLAFS）13期生
+  name_en: "WINGS-GLAFS (World-leading Innovative Graduate Study Program in Gerontology: Global Leadership Initiative for Age-Friendly Society), The University of Tokyo"
+  start: 2026-10
+  end: present
+  cv: false                     # CV ではフェローシップの節にだけ載せる
+
+- name: 東京大学大学院 工学系研究科 社会基盤学専攻 修士課程
+  name_en: Master's Program, Department of Civil Engineering, Graduate School of Engineering, The University of Tokyo
+  start: 2026-04
+  end: present
+  details:
+    - 指導教員：福田大輔 教授（次世代インフラシステム研究室）
+  details_en:
+    - "Advisor: Prof. Daisuke Fukuda (Lab for Innovative Infrastructure Systems)"
+
+- name: 東京大学 工学部 社会基盤学科
+  name_en: Department of Civil Engineering, Faculty of Engineering, The University of Tokyo
+  start: 2024-04
+  end: 2026-03
+  details:
+    - 指導教員：福田大輔 教授（次世代インフラシステム研究室）
+    - 卒業論文：「長期的な人口動態調整を考慮した数量空間モデルの推定とインフラ政策の便益評価」
+  details_en:
+    - "Advisor: Prof. Daisuke Fukuda (Lab for Innovative Infrastructure Systems)"
+    - "Thesis: Long-term Infrastructure Policy Evaluation in a Dynamic Quantitative Spatial Framework"
+
+- name: 東京大学 教養学部 理科一類
+  name_en: Natural Sciences I, College of Arts and Sciences, The University of Tokyo
+  start: 2022-04
+  end: 2024-03
+
+- name: 兵庫県立大学附属高等学校
+  name_en: The High School of University of Hyogo
+  start: 2019-04
+  end: 2022-03
+  cv: false
+
+- name: 兵庫県立大学附属中学校
+  name_en: The Junior High School of University of Hyogo
+  start: 2016-04
+  end: 2019-03
+  cv: false

@@ -14,6 +14,18 @@ Home の英語版（`index.qmd`）・日本語版（`ja/index.qmd`）の両方�
 会期の最終日（`date_end`、なければ `date`）が閲覧日以降のものには「Upcoming／予定」のラベルが付く（ページ内のスクリプトで判定するので再ビルドは不要）。
 表示の書式は `_templates/presentations-en.ejs` / `_templates/presentations-ja.ejs` で決めている。
 
+## CV（日英 PDF）
+
+`data/` の YAML（`cv.yml`・`education.yml`・`awards.yml`・`fellowships.yml`・`wip.yml`・`teaching.yml`・`experience.yml`、学会発表は `presentations.yml`）から、`cv/cv.typ`（Typst）で `cv/cv-ja.pdf`・`cv/cv-en.pdf` を生成する。
+
+```
+bash scripts/build-cv.sh
+```
+
+`./build.sh` と GitHub Actions のビルドでは自動で先に実行される。生成した PDF は Git に入れず（`.gitignore`）、`_quarto.yml` の `resources` でサイトの `/cv/` にコピーされる。
+`quarto preview` 中に YAML を直しても CV は再生成されないので、そのときは上のコマンドを手で実行する。
+国内学会・国際学会の分類は `presentations.yml` の `language: ja` の有無で決めている。
+
 ## 正規URLとサイトマップ
 
 各ページに canonical タグが付く（`_quarto.yml` の `canonical-url: true`。トップは `index.qmd`・`ja/index.qmd` でそれぞれ `/`・`/ja/` を指定）。

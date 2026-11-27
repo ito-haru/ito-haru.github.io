@@ -5,6 +5,7 @@ __pycache__/
 .DS_Store
 /site_libs/
 /blog-listing.json
+/cv/*.pdf
 
 **/*.quarto_ipynb
 

@@ -15,22 +15,22 @@
 }
 
 .pres-list li {
-  margin-bottom: 1em;
+  margin-bottom: 0.9em;
 }
 
 .pres-date {
   display: block;
-  color: #6c757d;
-  font-size: 0.9em;
+  color: #6e7781;
+  font-size: 0.85em;
 }
 
 /* 今後の発表の「Upcoming／予定」ラベル */
 .pres-upcoming {
   margin-left: 0.6em;
   padding: 0.05em 0.5em;
-  border: 1px solid #18bc9c;
+  border: 1px solid #1a5fb4;
   border-radius: 0.6em;
-  color: #18bc9c;
+  color: #1a5fb4;
   font-size: 0.85em;
 }
 
@@ -41,4 +41,43 @@
     margin-left: auto;
     margin-right: auto;
   }
+}
+
+/* Work in Progress のリスト（data/wip.yml から生成） */
+.wip-list {
+  padding-left: 1.5em;
+}
+
+.wip-list li {
+  margin-bottom: 0.5em;
+}
+
+.wip-link {
+  font-size: 0.9em;
+}
+
+/* 広い画面では日付を左の列に並べる */
+@media (min-width: 768px) {
+  .pres-list li {
+    display: grid;
+    grid-template-columns: 7.5em 1fr;
+    column-gap: 1em;
+  }
+
+  .pres-date {
+    font-size: 0.9em;
+    line-height: inherit;
+  }
+
+  .pres-upcoming {
+    display: inline-block;
+    margin-left: 0;
+    margin-top: 0.2em;
+  }
+}
+
+/* リスト（listing）の下に余分な余白が出ないようにする */
+main .quarto-listing {
+  padding-bottom: 0;
+  margin-bottom: 0;
 }

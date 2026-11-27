@@ -1,0 +1,61 @@
+/*-- scss:defaults --*/
+// サイト全体の見た目（Bootstrap の変数を上書き）
+// 白基調・細めの本文カラム・システムフォント（和文はヒラギノ角ゴ）
+
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+$font-size-root: 15px;
+$line-height-base: 1.7;
+
+$body-color: #1f2328;
+$text-muted: #6e7781;
+$link-color: #1a5fb4;
+$link-decoration: none;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #1f2328;
+$navbar-hl: #1a5fb4;
+
+$headings-font-weight: 600;
+$h1-font-size: 1.75rem;
+$h2-font-size: 1.2rem;
+$h3-font-size: 1.05rem;
+
+$toc-color: #6e7781;
+
+/*-- scss:rules --*/
+
+// ナビゲーションバー：白地に細い下線
+.navbar {
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+// 本文中のリンクはホバー時だけ下線
+main a:hover {
+  text-decoration: underline;
+}
+
+// 節見出し：上に細い罫線を引いて区切る
+main h2 {
+  margin-top: 2rem;
+  padding-top: 1.4rem;
+  padding-bottom: 0;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: none;
+}
+
+// 左の目次（節へのナビゲーション）
+#TOC .nav-link,
+#TOC a {
+  font-size: 0.85rem;
+}
+
+// 文書タイトル（名前）は少し控えめに
+.quarto-title h1.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+}

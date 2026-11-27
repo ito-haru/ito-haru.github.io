@@ -1,0 +1,18 @@
+# インターンシップ・職歴（書いた順に表示する。新しいものを上に）
+# 必須: name, start（YYYY-MM）
+# 任意: end（YYYY-MM または present）, details, *_en（英語版 CV 用の表記）
+# start が CV を生成した月より先なら，end: present は出さず「YYYY年M月 –」とだけ表示する
+
+- name: 東京大学 技術補佐員
+  name_en: Technical Assistant, The University of Tokyo
+  start: 2026-11
+  end: present
+
+- name: HENNGE株式会社（長期インターン）
+  name_en: HENNGE K.K. (Long-term Internship)
+  start: 2025-01
+  end: 2026-10
+  details:
+    - カスタマーサクセス（2025年1月 – 3月）を経て，プロダクトマネジメント部門にて HENNGE One Identity Edition のディスカバリー業務を担当（2025年3月 – 2026年10月）．
+  details_en:
+    - Customer Success (Jan – Mar 2025), then product discovery for HENNGE One Identity Edition in the Product Management Division (Mar 2025 – Oct 2026).

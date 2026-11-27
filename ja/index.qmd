@@ -3,12 +3,16 @@ title: "伊藤 晴人 (Haruto Ito)"
 lang: ja
 description: "東京大学大学院 工学系研究科 社会基盤学専攻 修士課程。研究関心：交通経済学・空間経済学・便益分析・高速鉄道・交通再編・人口動態"
 hide-description: true
-toc: false
-page-layout: full
+toc: true
+toc-title: "目次"
 canonical-url: https://harutoito.com/ja/
 aliases:
   - research.html
 listing:
+  - id: wip
+    contents: ../data/wip.yml
+    template: ../_templates/wip.ejs
+    sort: false
   - id: presentations
     contents: ../data/presentations.yml
     template: ../_templates/presentations-ja.ejs
@@ -27,6 +31,8 @@ open-graph:
   locale: ja_JP
 about:
   template: solana
+  image-width: 10em
+  image-shape: rounded
   image: ../images/profile.JPEG
 include-in-header:
   - person-ld.html
@@ -41,7 +47,13 @@ include-in-header:
 | [高齢社会総合研究国際卓越大学院（WINGS-GLAFS）](http://www.glafs.u-tokyo.ac.jp/) 履修生
 
 **研究関心：** 交通経済学・空間経済学・便益分析・高速鉄道・交通再編・人口動態\
-**所属学会：** 土木学会、応用地域学会
+**所属学会：** 土木学会、応用地域学会\
+**CV：** [日本語（PDF）](/cv/cv-ja.pdf)・[English (PDF)](/cv/cv-en.pdf)
+
+## 進行中の研究
+
+::: {#wip}
+:::
 
 ## 学会発表
 

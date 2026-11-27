@@ -2,12 +2,16 @@
 title: "Haruto Ito"
 description: "Master's student in Civil Engineering at the University of Tokyo. Research interests: transportation and spatial economics, high-speed rail, population dynamics."
 hide-description: true
-toc: false
-page-layout: full
+toc: true
+toc-title: "Contents"
 canonical-url: https://harutoito.com/
 aliases:
   - research.html
 listing:
+  - id: wip
+    contents: data/wip.yml
+    template: _templates/wip.ejs
+    sort: false
   - id: presentations
     contents: data/presentations.yml
     template: _templates/presentations-en.ejs
@@ -24,6 +28,8 @@ listing:
       type: talk
 about:
   template: solana
+  image-width: 10em
+  image-shape: rounded
   image: images/profile.JPEG
 include-in-header:
   - person-ld.html
@@ -38,7 +44,13 @@ include-in-header:
 | Student, [WINGS-GLAFS](http://www.glafs.u-tokyo.ac.jp/)
 
 **Research Interests:** Transportation Economics, Spatial Economics, Welfare Analysis, High-Speed Rail, Transportation Network Restructuring, Population Dynamics\
-**Memberships:** Japan Society of Civil Engineers (JSCE), Applied Regional Science Conference (ARSC)
+**Memberships:** Japan Society of Civil Engineers (JSCE), Applied Regional Science Conference (ARSC)\
+**CV:** [English (PDF)](/cv/cv-en.pdf) · [日本語 (PDF)](/cv/cv-ja.pdf)
+
+## Work in Progress
+
+::: {#wip}
+:::
 
 ## Presentations
 
