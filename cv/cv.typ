@@ -119,10 +119,10 @@
   w.title
   if "coauthors" in w { " (with " + w.coauthors.join(", ", last: " and ") + ")" }
   // 英文の中なので，日本語版でも半角の括弧と区切りを使う
+  // リンクは URL を出さず，ラベルを [Label] の形でクリックできるようにする
   if "links" in w {
-    " ("
-    w.links.map(l => [#l.label: #link(l.url, l.url.replace("https://", ""))]).join("; ")
-    ")"
+    " "
+    w.links.map(l => link(l.url, "[" + l.label + "]")).join(" ")
   }
 }))
 
