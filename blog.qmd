@@ -1,10 +1,10 @@
 ---
 title: "Blog"
+lang: ja
 listing:
   contents: posts
   sort: "date desc"
   type: default
-  fields: [date, title, description, categories]
-  categories: true
+  fields: [date, title, description]
   feed: true
 ---

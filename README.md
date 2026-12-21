@@ -35,10 +35,7 @@ bash scripts/build-cv.sh
 ## ブログ記事の追加
 
 ```
-./new-post.sh en "Title"                       # 英語記事
-./new-post.sh ja "タイトル"                      # 日本語記事
-./new-post.sh both "English Title" "日本語タイトル"  # バイリンガル記事
+./new-post.sh "タイトル"
 ```
 
-`posts/<slug>/index.qmd` を生成し、title・author・date・lang・categories を埋める。
-記事は言語ごとに書き分けてよく（`lang: en` / `lang: ja`）、`both` の場合は `.panel-tabset` でEnglish/日本語を1ページ内に併記する。
+`posts/<日付>/index.qmd` を生成し、title・author・date・lang を埋める（同じ日付のフォルダがあれば `-2`, `-3`… を付ける）。2つ目の引数でフォルダ名を指定することもできる。
