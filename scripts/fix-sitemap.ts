@@ -18,8 +18,8 @@ function modified(file: string) {
   if (!history) return "";
   const source = file.replace(/\.html$/, ".qmd");
   const paths = [source];
-  if (file === "blog.html") paths.push("posts");
-  if (file === "notes.html") paths.push("assets/notes");
+  if (file === "blog/index.html") paths.push("posts");
+  if (file === "notes/index.html") paths.push("assets/notes");
   if (file === "index.html" || file === "ja/index.html") {
     paths.push("data/wip.yml", "data/presentations.yml", "_templates");
   }

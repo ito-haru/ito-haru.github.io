@@ -23,12 +23,12 @@ website:
       - text: "日本語"
         href: /ja/
       - text: "Notes"
-        href: notes.qmd
+        href: notes/index.qmd
       - text: "Blog"
-        href: blog.qmd
+        href: blog/index.qmd
     right:
       - icon: rss
-        href: blog.xml
+        href: /blog/index.xml
         aria-label: RSS feed
       - icon: github
         href: https://github.com/ito-haru

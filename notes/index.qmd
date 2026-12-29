@@ -1,6 +1,7 @@
 ---
 title: "Notes"
 lang: ja
+aliases: [/notes.html]
 description: "勉強会の資料や，研究に関する解説"
 hide-description: true
 toc: true
@@ -16,5 +17,5 @@ open-graph:
 
 <!-- PDF は assets/notes/ に置く -->
 
-- **交通分野におけるQSMの位置付け・現状・今後** \[[ノート](assets/notes/qsm-transport-note.pdf)\] \[[スライド](assets/notes/qsm-transport-slides.pdf)\]\
+- **交通分野におけるQSMの位置付け・現状・今後** \[[ノート](/assets/notes/qsm-transport-note.pdf)\] \[[スライド](/assets/notes/qsm-transport-slides.pdf)\]\
   2026年12月28日（研究室でのQSM勉強会）

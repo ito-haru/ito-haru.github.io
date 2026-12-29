@@ -1,10 +1,11 @@
 ---
 title: "Blog"
 lang: ja
+aliases: [/blog.html]
 open-graph:
   locale: ja_JP
 listing:
-  contents: posts
+  contents: "../posts/*/index.qmd"
   sort: "date desc"
   type: default
   fields: [date, title, description]

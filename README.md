@@ -30,12 +30,12 @@ bash scripts/build-cv.sh
 
 各ページに canonical タグが付く（`_quarto.yml` の `canonical-url: true`。トップは `index.qmd`・`ja/index.qmd` でそれぞれ `/`・`/ja/` を指定）。
 ビルド後に `scripts/fix-sitemap.ts` がサイトマップの `…/index.html` を末尾スラッシュの URL に書き換え、canonical タグとそろえる。
-サイト内のリンクも `index.html` 付きにせず、`/`・`/ja/` を使う。
+サイト内のリンクも `index.html` 付きにせず、`/`・`/ja/`・`/notes/`・`/blog/` を使う。
 
 ## Notes（勉強会資料・解説）の追加
 
-`notes.qmd` に箇条書きで直接書き足す。資料が増えてきたら、勉強会ごとに `##` の節に分ける。
-PDF は `assets/notes/` に置き、`notes.qmd` から相対パスでリンクする（リンクした PDF はビルド時に自動でコピーされる）。
+`notes/index.qmd` に箇条書きで直接書き足す。資料が増えてきたら、勉強会ごとに `##` の節に分ける。
+PDF は `assets/notes/` に置き、`notes/index.qmd` から `/assets/notes/…` でリンクする（リンクした PDF はビルド時に自動でコピーされる）。
 差し替えるときは同じファイル名で上書きすると URL が変わらない。過去の版は Git の履歴に残る。
 
 ## ブログ記事の追加
