@@ -17,5 +17,5 @@ open-graph:
 
 <!-- PDF は assets/notes/ に置く -->
 
-- **交通分野におけるQSMの位置付け・現状・今後** \[[ノート](/assets/notes/qsm-transport-note.pdf)\] \[[スライド](/assets/notes/qsm-transport-slides.pdf)\]\
-  2026年12月28日（研究室でのQSM勉強会）
+- **交通分野におけるQSMの位置付け・現状・今後 ―Hörcher et al. (2027) をもとに―**\
+  2026年12月28日（研究室でのQSM勉強会） \[[ノート](/assets/notes/qsm-transport-note.pdf)\] \[[スライド](/assets/notes/qsm-transport-slides.pdf)\]
