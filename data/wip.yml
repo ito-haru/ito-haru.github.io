@@ -5,15 +5,12 @@
 #       links（論文・スライド・EA・コードなどへのリンク。label と url の組を並べる）
 #       site: false（サイトには出さず CV にだけ出す）
 
-- title: "Migration, Option Value, and the Spatial Distribution of Benefits: Dynamic Welfare Analysis of High-Speed Rail in Japan"
-  coauthors: [Daisuke Fukuda]
-  links:
-    - label: Extended Abstract
-      url: https://drive.google.com/file/d/1WVF594jSKEL4HZ3EBELoDPwblyQYH9ML/view
-
-- title: The Incidence of Transport Benefits in Dynamic Quantitative Spatial Models
+- title: Understanding Welfare Analysis in Dynamic Quantitative Spatial Models
   coauthors: [Daisuke Fukuda]
   site: false
+
+- title: Dynamic Welfare Analysis of High-Speed Rail in Japan
+  coauthors: [Daisuke Fukuda]
 
 - title: "Econox: A JAX-based Toolkit for Structural Modeling and Estimation"
   links:
