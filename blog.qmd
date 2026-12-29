@@ -1,6 +1,8 @@
 ---
 title: "Blog"
 lang: ja
+open-graph:
+  locale: ja_JP
 listing:
   contents: posts
   sort: "date desc"

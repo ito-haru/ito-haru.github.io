@@ -1,0 +1,20 @@
+---
+title: "Notes"
+lang: ja
+description: "勉強会の資料や，研究に関する解説"
+hide-description: true
+toc: true
+toc-title: "目次"
+open-graph:
+  locale: ja_JP
+---
+
+勉強会などで作った資料を，少しずつ置いていこうかなと思っています．
+
+内容の正確さには注意していますが，誤りが含まれている可能性があります．
+お気づきの点があれば，contact [at] harutoito.com までご指摘いただけると嬉しいです．
+
+<!-- PDF は assets/notes/ に置く -->
+
+- **交通分野におけるQSMの位置付け・現状・今後** \[[ノート](assets/notes/qsm-transport-note.pdf)\] \[[スライド](assets/notes/qsm-transport-slides.pdf)\]\
+  2026年12月28日（研究室でのQSM勉強会）

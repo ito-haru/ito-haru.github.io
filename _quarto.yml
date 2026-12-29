@@ -22,6 +22,8 @@ website:
         href: /
       - text: "日本語"
         href: /ja/
+      - text: "Notes"
+        href: notes.qmd
       - text: "Blog"
         href: blog.qmd
     right:
